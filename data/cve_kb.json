@@ -1,0 +1,1943 @@
+[
+  {
+    "library_name": "com.squareup.okhttp3:okhttp",
+    "aliases": [
+      "com.squareup.okhttp3.okhttp",
+      "okhttp",
+      "com.squareup.okhttp:okhttp",
+      "com.squareup.okhttp_okhttp"
+    ],
+    "cve_id": "CVE-2021-0341",
+    "affected_versions": [
+      "3.12.0",
+      "3.12.1",
+      "3.12.2",
+      "3.12.3",
+      "3.12.4",
+      "3.12.5",
+      "3.12.6",
+      "3.12.7",
+      "3.12.8",
+      "3.12.9"
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-0341/okhttp-CVE-2021-0341-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-0341/okhttp-CVE-2021-0341-post.jar",
+    "patch_diff": "data/patches/CVE-2021-0341/CVE-2021-0341_f574ea2f5259d9040f264ddeb582fb1ce563f10c.diff"
+  },
+  {
+    "library_name": "org.apache.commons:commons-compress",
+    "aliases": [
+      "commons-compress",
+      "org.apache.commons.compress",
+      "org.apache.commons:commons-compress"
+    ],
+    "cve_id": "CVE-2018-1324",
+    "affected_versions": [
+      "1.16",
+      "1.17"
+    ],
+    "pre_patch_jar": "data/patches/CVE-2018-1324/commons-compress-CVE-2018-1324-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2018-1324/commons-compress-CVE-2018-1324-post.jar",
+    "patch_diff": "data/patches/CVE-2018-1324/CVE-2018-1324_2a2f1dc48e22a34ddb72321a4db211da91aa933b.diff"
+  },
+  {
+    "library_name": "com.github.junrar:junrar",
+    "aliases": [
+      "com.github.junrar.junrar",
+      "junrar",
+      "com.github.junrar:junrar"
+    ],
+    "cve_id": "CVE-2026-28208",
+    "affected_versions": [
+      "7.5.5"
+    ],
+    "pre_patch_jar": "data/patches/CVE-2026-28208/junrar-CVE-2026-28208-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2026-28208/junrar-CVE-2026-28208-post.jar",
+    "patch_diff": "data/patches/CVE-2026-28208/CVE-2026-28208_b9e62b4e76.diff"
+  },
+  {
+    "library_name": "ch.acra.acra",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2012-5812",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2012-5812/acra-CVE-2012-5812-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2012-5812/acra-CVE-2012-5812-post.jar",
+    "patch_diff": "data/patches/CVE-2012-5812/CVE-2012-5812_fff732595164baf233d911386a3965dc516cf081.diff"
+  },
+  {
+    "library_name": "ch.qos.logback.logback-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2017-5929",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2017-5929/logback-classic-CVE-2017-5929-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2017-5929/logback-classic-CVE-2017-5929-post.jar",
+    "patch_diff": "data/patches/CVE-2017-5929/CVE-2017-5929_f46044b805bca91efe5fd6afe52257cd02f775f8.diff"
+  },
+  {
+    "library_name": "ch.qos.logback.logback-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2017-5929",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2017-5929/logback-android-CVE-2017-5929-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2017-5929/logback-android-CVE-2017-5929-post.jar",
+    "patch_diff": "data/patches/CVE-2017-5929/CVE-2017-5929_f46044b805bca91efe5fd6afe52257cd02f775f8.diff"
+  },
+  {
+    "library_name": "ch.qos.logback.logback-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2017-5929",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2017-5929/logback-core-CVE-2017-5929-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2017-5929/logback-core-CVE-2017-5929-post.jar",
+    "patch_diff": "data/patches/CVE-2017-5929/CVE-2017-5929_f46044b805bca91efe5fd6afe52257cd02f775f8.diff"
+  },
+  {
+    "library_name": "org.apache.logging.log4j.log4j-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2017-5645",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2017-5645/log4j-core-CVE-2017-5645-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2017-5645/log4j-core-CVE-2017-5645-post.jar",
+    "patch_diff": "data/patches/CVE-2017-5645/CVE-2017-5645_5dcc19215827db29c993d0305ee2b0d8dd05939d.diff"
+  },
+  {
+    "library_name": "org.apache.logging.log4j.log4j-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-9488",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-9488/log4j-core-CVE-2020-9488-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-9488/log4j-core-CVE-2020-9488-post.jar",
+    "patch_diff": "data/patches/CVE-2020-9488/CCVE-2020-9488_PR626.diff"
+  },
+  {
+    "library_name": "org.apache.logging.log4j.log4j-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-44228",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-44228/log4j-core-2.15.0-CVE-2021-44228-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-44228/log4j-core-2.15.0-CVE-2021-44228-post.jar",
+    "patch_diff": "data/patches/CVE-2021-44228/CVE-2021-44228_c77b3cb39312b83b053d23a2158b99ac7de44dd3.diff"
+  },
+  {
+    "library_name": "org.apache.logging.log4j.log4j-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-44832",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-44832/log4j-core-CVE-2021-44832-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-44832/log4j-core-CVE-2021-44832-post.jar",
+    "patch_diff": "data/patches/CVE-2021-44832/CVE-2021-44832_05db5f9527254632b59aed2a1d78a32c5ab74f16.diff"
+  },
+  {
+    "library_name": "org.apache.logging.log4j.log4j-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-45046",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-45046/log4j-core-2.16.0-CVE-2021-45046-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-45046/log4j-core-2.16.0-CVE-2021-45046-post.jar",
+    "patch_diff": "data/patches/CVE-2021-45046/CVE-2021-45046_c362aff473e9812798ff8f25f30a2619996605d5.diff"
+  },
+  {
+    "library_name": "org.apache.logging.log4j.log4j-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-45105",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-45105/log4j-core-CVE-2021-45105-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-45105/log4j-core-CVE-2021-45105-post.jar",
+    "patch_diff": "data/patches/CVE-2021-45105/CVE-2021-45105_806023265f8c905b2dd1d81fd2458f64b2ea0b5e.diff"
+  },
+  {
+    "library_name": "org.apache.logging.log4j.log4j-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2025-68161",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2025-68161/log4j-core-CVE-2025-68161-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2025-68161/log4j-core-CVE-2025-68161-post.jar",
+    "patch_diff": "data/patches/CVE-2025-68161/CVE-2025-68161_c1bf135fe2.diff"
+  },
+  {
+    "library_name": "ch.qos.logback.logback-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2026-1225",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2026-1225/logback-core-CVE-2026-1225-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2026-1225/logback-core-CVE-2026-1225-post.jar",
+    "patch_diff": "data/patches/CVE-2026-1225/CVE-2026-1225_6e51304c97.diff"
+  },
+  {
+    "library_name": "ch.qos.logback.logback-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2025-11226",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2025-11226/logback-core-CVE-2025-11226-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2025-11226/logback-core-CVE-2025-11226-post.jar",
+    "patch_diff": "data/patches/CVE-2025-11226/CVE-2025-11226_9ff61db9c3.diff"
+  },
+  {
+    "library_name": "ch.qos.logback.logback-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-12801",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-12801/logback-core-CVE-2024-12801-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-12801/logback-core-CVE-2024-12801-post.jar",
+    "patch_diff": "data/patches/CVE-2024-12801/CVE-2024-12801_fecaf4a842.diff"
+  },
+  {
+    "library_name": "ch.qos.logback.logback-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-12798",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-12798/logback-core-CVE-2024-12798-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-12798/logback-core-CVE-2024-12798-post.jar",
+    "patch_diff": "data/patches/CVE-2024-12798/CVE-2024-12798_2cb6d52.diff"
+  },
+  {
+    "library_name": "ch.qos.logback.logback-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-12798",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-12798/logback-core-CVE-2024-12798-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-12798/logback-core-CVE-2024-12798-post.jar",
+    "patch_diff": "data/patches/CVE-2024-12798/CVE-2024-12798_2cb6d52.diff"
+  },
+  {
+    "library_name": "com.squareup.okio.okio",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2023-3635",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2023-3635/okio-CVE-2023-3635-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2023-3635/okio-CVE-2023-3635-post.jar",
+    "patch_diff": "data/patches/CVE-2023-3635/CVE-2023-3635_0c039ca6c6.diff"
+  },
+  {
+    "library_name": "org.apache.httpcomponents.httpclient",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2013-4366",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2013-4366/httpclient-CVE-2013-4366-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2013-4366/httpclient-CVE-2013-4366-post.jar",
+    "patch_diff": "data/patches/CVE-2013-4366/CVE-2013-4366_0ee81da8b3.diff"
+  },
+  {
+    "library_name": "org.apache.httpcomponents.httpclient",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2014-3577",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2014-3577/httpclient-CVE-2014-3577-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2014-3577/httpclient-CVE-2014-3577-post.jar",
+    "patch_diff": "data/patches/CVE-2014-3577/CVE-2014-3577_51cc67567765d67f878f0dcef61b5ded454d3122.diff"
+  },
+  {
+    "library_name": "org.apache.httpcomponents.httpclient",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2015-5262",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2015-5262/httpclient-CVE-2015-5262-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2015-5262/httpclient-CVE-2015-5262-post.jar",
+    "patch_diff": "data/patches/CVE-2015-5262/CVE-2015-5262_09027e7286974bf6b61f4106395da2623121db8d.diff"
+  },
+  {
+    "library_name": "org.apache.httpcomponents.httpclient",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2015-5262",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2015-5262/httpclient-CVE-2015-5262-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2015-5262/httpclient-CVE-2015-5262-post.jar",
+    "patch_diff": "data/patches/CVE-2015-5262/CVE-2015-5262_09027e7286974bf6b61f4106395da2623121db8d.diff"
+  },
+  {
+    "library_name": "org.apache.httpcomponents.httpclient",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2015-5262",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2015-5262/httpclient-CVE-2015-5262-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2015-5262/httpclient-CVE-2015-5262-post.jar",
+    "patch_diff": "data/patches/CVE-2015-5262/CVE-2015-5262_09027e7286974bf6b61f4106395da2623121db8d.diff"
+  },
+  {
+    "library_name": "io.netty.netty-all",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2014-0193",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2014-0193/netty-all-CVE-2014-0193-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2014-0193/netty-all-CVE-2014-0193-post.jar",
+    "patch_diff": "data/patches/CVE-2014-0193/CVE-2014-0193_8599ab5bdb761bb99d41a975d689f74c12e4892b.diff"
+  },
+  {
+    "library_name": "io.netty.netty-all",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-4970",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-4970/netty-all-CVE-2016-4970-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-4970/netty-all-CVE-2016-4970-post.jar",
+    "patch_diff": "data/patches/CVE-2016-4970/CVE-2016-4970_524156f164a910b8b0978d27a2c700a19cd8048.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-19362",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2018-19362/jackson-databind-CVE-2018-19362-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2018-19362/jackson-databind-CVE-2018-19362-post.jar",
+    "patch_diff": "data/patches/CVE-2018-19362/CVE-2018-19362_7.5_CWE-502_42912cac4753f3f718ece875e4d486f8264c2f2b.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-14379",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-14379/jackson-databind-CVE-2019-14379-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-14379/jackson-databind-CVE-2019-14379-post.jar",
+    "patch_diff": "data/patches/CVE-2019-14379/CVE-2019-14379_0b493a1d7d.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-17267",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-17267/jackson-databind-CVE-2019-17267-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-17267/jackson-databind-CVE-2019-17267-post.jar",
+    "patch_diff": "data/patches/CVE-2019-17267/CVE-2019-17267-191a4cdf87b56d2ddddb77edd895ee756b7f75eb.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-36182",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-36182/jackson-databind-CVE-2020-36182-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-36182/jackson-databind-CVE-2020-36182-post.jar",
+    "patch_diff": "data/patches/CVE-2020-36182/CVE-2020-36182_3ded28aece694d0df39c9f0fa1ff385b14a8656b.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-20190",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-20190/jackson-databind-CVE-2021-20190-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-20190/jackson-databind-CVE-2021-20190-post.jar",
+    "patch_diff": "data/patches/CVE-2021-20190/CVE-2021-20190_7dbf51bf78d157098074a20bd9da39bd48c18e4a.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-12022",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2018-12022/jackson-databind-CVE-2018-12022-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2018-12022/jackson-databind-CVE-2018-12022-post.jar",
+    "patch_diff": "data/patches/CVE-2018-12022/CVE-2018-12022_28badf7ef60ac3e7ef151cd8e8ec010b8479226.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-5968",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2018-5968/jackson-databind-CVE-2018-5968-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2018-5968/jackson-databind-CVE-2018-5968-post.jar",
+    "patch_diff": "data/patches/CVE-2018-5968/CVE-2018-5968_038b471e2efde2e8f96b4e0be958d3e5a1ff1d0.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-14439",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-14439/jackson-databind-CVE-2019-14439-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-14439/jackson-databind-CVE-2019-14439-post.jar",
+    "patch_diff": "data/patches/CVE-2019-14439/CVE-2019-14439_5.0_CWE-200_ad418eeb974e357f2797aef64aa0e3ffaaa6125b.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-11112",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-11112/jackson-databind-CVE-2020-11112-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-11112/jackson-databind-CVE-2020-11112-post.jar",
+    "patch_diff": "data/patches/CVE-2020-11112/CVE-2020-11112_08fbfac.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-36518",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-36518/jackson-databind-CVE-2020-36518-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-36518/jackson-databind-CVE-2020-36518-post.jar",
+    "patch_diff": "data/patches/CVE-2020-36518/CVE-2020-36518_fcfc4998ec23f0b1f7f8a9521c2b317b6c25892b.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-46877",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-46877/jackson-databind-CVE-2021-46877-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-46877/jackson-databind-CVE-2021-46877-post.jar",
+    "patch_diff": "data/patches/CVE-2021-46877/CVE-2021-46877_3ccde7d938fea547e598fdefe9a82cff37fed5cb.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-19360",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2018-19360/jackson-databind-CVE-2018-19360-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2018-19360/jackson-databind-CVE-2018-19360-post.jar",
+    "patch_diff": "data/patches/CVE-2018-19360/CVE-2018-19360_7.5_CWE-502_42912cac4753f3f718ece875e4d486f8264c2f2b.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-12086",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-12086/jackson-databind-CVE-2019-12086-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-12086/jackson-databind-CVE-2019-12086-post.jar",
+    "patch_diff": "data/patches/CVE-2019-12086/CVE-2019-12086_5.0_CWE-200_d30f036208ab1c60bd5ce429cb4f7f1a3e5682e8.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-25649",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-25649/jackson-databind-CVE-2020-25649-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-25649/jackson-databind-CVE-2020-25649-post.jar",
+    "patch_diff": "data/patches/CVE-2020-25649/CVE-2020-25649_3d932709abd0b5390efe67451653fc9efa9db677.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-8840",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-8840/jackson-databind-CVE-2020-8840-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-8840/jackson-databind-CVE-2020-8840-post.jar",
+    "patch_diff": "data/patches/CVE-2020-8840/CVE-2020-8840_914e7c9f.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2022-42003",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2022-42003/jackson-databind-CVE-2022-42003-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2022-42003/jackson-databind-CVE-2022-42003-post.jar",
+    "patch_diff": "data/patches/CVE-2022-42003/CVE-2022-42003_d78d00ee7b5245b93103fef3187f70543d67ca33.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-19361",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2018-19361/jackson-databind-CVE-2018-19361-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2018-19361/jackson-databind-CVE-2018-19361-post.jar",
+    "patch_diff": "data/patches/CVE-2018-19361/CVE-2018-19361_7.5_CWE-502_42912cac4753f3f718ece875e4d486f8264c2f2b.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-12814",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-12814/jackson-databind-CVE-2019-12814-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-12814/jackson-databind-CVE-2019-12814-post.jar",
+    "patch_diff": "data/patches/CVE-2019-12814/CVE-2019-12814_5f7c69bba07a7155adde130d9dee2e54a54f1fa5.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-14893",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-14893/jackson-databind-CVE-2019-14893-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-14893/jackson-databind-CVE-2019-14893-post.jar",
+    "patch_diff": "data/patches/CVE-2019-14893/CVE-2019-14893_7.5_CWE-502_998efd708284778f29d83d7962a9bd935c228317.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-35728",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-35728/jackson-databind-CVE-2020-35728-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-35728/jackson-databind-CVE-2020-35728-post.jar",
+    "patch_diff": "data/patches/CVE-2020-35728/CVE-2020-35728_e8a365fd20.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-9546",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-9546/jackson-databind-CVE-2020-9546-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-9546/jackson-databind-CVE-2020-9546-post.jar",
+    "patch_diff": "data/patches/CVE-2020-9546/CVE-2020-9546_1e64db6a2fad331f96c7363fda3bc5f3dffa25bb.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.core.jackson-databind",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2022-42004",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2022-42004/jackson-databind-CVE-2020-9546-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2022-42004/jackson-databind-CVE-2020-9546-post.jar",
+    "patch_diff": "data/patches/CVE-2022-42004/CVE-2022-42004_f97fe673ea.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.dataformat.jackson-dataformat-xml",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-3720",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-3720/jackson-dataformat-xml-CVE-2016-3720-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-3720/jackson-dataformat-xml-CVE-2016-3720-post.jar",
+    "patch_diff": "data/patches/CVE-2016-3720/CVE-2016-3720_f0f19a4c924d9db9a1e2830434061c8640092cc0.diff"
+  },
+  {
+    "library_name": "com.fasterxml.jackson.dataformat.jackson-dataformat-xml",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-7051",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-7051/jackson-dataformat-xml-CVE-2016-7051-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-7051/jackson-dataformat-xml-CVE-2016-7051-post.jar",
+    "patch_diff": "data/patches/CVE-2016-7051/CVE-2016-7051_eeff2c312e9d4caa8c9f27b8f740c7529d00524a.diff"
+  },
+  {
+    "library_name": "com.thoughtworks.xstream.xstream",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2013-7285",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2013-7285/xstream-CVE-2013-7285-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2013-7285/xstream-CVE-2013-7285-post.jar",
+    "patch_diff": "data/patches/CVE-2013-7285/CVE-2013-7285_6344867dce6767af7d0fe34fb393271a6456672d.diff"
+  },
+  {
+    "library_name": "com.thoughtworks.xstream.xstream",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-3674",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-3674/xstream-CVE-2016-3674-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-3674/xstream-CVE-2016-3674-post.jar",
+    "patch_diff": "data/patches/CVE-2016-3674/CVE-2016-3674_XSTREAM_1_4_8_to_XSTREAM_1_4_9.diff"
+  },
+  {
+    "library_name": "com.thoughtworks.xstream.xstream",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-26217",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-26217/xstream-CVE-2020-26217-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-26217/xstream-CVE-2020-26217-post.jar",
+    "patch_diff": "data/patches/CVE-2020-26217/CVE-2020-26217_373ef1ca01.diff"
+  },
+  {
+    "library_name": "com.thoughtworks.xstream.xstream",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-26258",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-26258/xstream-CVE-2020-26258-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-26258/xstream-CVE-2020-26258-post.jar",
+    "patch_diff": "data/patches/CVE-2020-26258/CVE-2020-26258_XSTREAM_1_4_14_to_XSTREAM_1_4_15.diff"
+  },
+  {
+    "library_name": "com.thoughtworks.xstream.xstream",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-26259",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-26259/xstream-CVE-2020-26259-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-26259/xstream-CVE-2020-26259-post.jar",
+    "patch_diff": "data/patches/CVE-2020-26259/CVE-2020-26259_XSTREAM_1_4_14_to_XSTREAM_1_4_15.diff"
+  },
+  {
+    "library_name": "com.thoughtworks.xstream.xstream",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-21348",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-21348/xstream-CVE-2021-21348-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-21348/xstream-CVE-2021-21348-post.jar",
+    "patch_diff": "data/patches/CVE-2021-21348/CVE-2021-21348_XSTREAM_1_4_15_to_XSTREAM_1_4_16.diff"
+  },
+  {
+    "library_name": "com.thoughtworks.xstream.xstream",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-29505",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-29505/xstream-CVE-2021-29505-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-29505/xstream-CVE-2021-29505-post.jar",
+    "patch_diff": "data/patches/CVE-2021-29505/CVE-2021-29505_b53e8bfd33.diff"
+  },
+  {
+    "library_name": "com.thoughtworks.xstream.xstream",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-39140",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-39140/xstream-CVE-2021-39140-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-39140/xstream-CVE-2021-39140-post.jar",
+    "patch_diff": "data/patches/CVE-2021-39140/CVE-2021-39140_652d72f38b33938c54fd3b2ef626cb7dce38001c.diff"
+  },
+  {
+    "library_name": "com.thoughtworks.xstream.xstream",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-39153",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-39153/xstream-CVE-2021-39153-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-39153/xstream-CVE-2021-39153-post.jar",
+    "patch_diff": "data/patches/CVE-2021-39153/CVE-2021-39153_652d72f38b33938c54fd3b2ef626cb7dce38001c.diff"
+  },
+  {
+    "library_name": "com.thoughtworks.xstream.xstream",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-43859",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-43859/xstream-CVE-2021-43859-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-43859/xstream-CVE-2021-43859-post.jar",
+    "patch_diff": "data/patches/CVE-2021-43859/CVE-2021-43859_10808fdad0.diff"
+  },
+  {
+    "library_name": "com.thoughtworks.xstream.xstream",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2022-40151",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2022-40151/xstream-CVE-2022-40151-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2022-40151/xstream-CVE-2022-40151-post.jar",
+    "patch_diff": "data/patches/CVE-2022-40151/CVE-2022-40151_XSTREAM_1_4_19_to_XSTREAM_1_4_20.diff"
+  },
+  {
+    "library_name": "com.thoughtworks.xstream.xstream",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-47072",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-47072/xstream-CVE-2024-47072-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-47072/xstream-CVE-2024-47072-post.jar",
+    "patch_diff": "data/patches/CVE-2024-47072/CVE-2024-47072_XSTREAM_1_4_20_to_XSTREAM_1_4_21.diff"
+  },
+  {
+    "library_name": "org.jsoup.jsoup",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2015-6748",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2015-6748/jsoup-CVE-2015-6748-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2015-6748/jsoup-CVE-2015-6748-post.jar",
+    "patch_diff": "data/patches/CVE-2015-6748/CVE-2015-6748_4edb78991f8d0bf87dafde5e01ccd8922065c9b2.diff"
+  },
+  {
+    "library_name": "org.jsoup.jsoup",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-37714",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-37714/jsoup-CVE-2021-37714-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-37714/jsoup-CVE-2021-37714-post.jar",
+    "patch_diff": "data/patches/CVE-2021-37714/CVE-2021-37714_jsoup-1.14.1_to_1.14.2.diff"
+  },
+  {
+    "library_name": "org.jsoup.jsoup",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-37714",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-37714/jsoup-CVE-2021-37714-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-37714/jsoup-CVE-2021-37714-post.jar",
+    "patch_diff": "data/patches/CVE-2021-37714/CVE-2021-37714_jsoup-1.14.1_to_1.14.2.diff"
+  },
+  {
+    "library_name": "org.jsoup.jsoup",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2022-36033",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2022-36033/jsoup-CVE-2022-36033-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2022-36033/jsoup-CVE-2022-36033-post.jar",
+    "patch_diff": "data/patches/CVE-2022-36033/CVE-2022-36033_4ea768d96b3d232e63edef9594766d44597b3882.diff"
+  },
+  {
+    "library_name": "com.google.code.gson.gson",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2022-25647",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2022-25647/gson-CVE-2022-25647-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2022-25647/gson-CVE-2022-25647-post.jar",
+    "patch_diff": "data/patches/CVE-2022-25647/CVE-2022-25647_e6fae590cf2a758c47cd5a17f9bf3780ce62c986.diff"
+  },
+  {
+    "library_name": "org.yaml.snakeyaml",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2017-18640",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2017-18640/snakeyaml-CVE-2017-18640-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2017-18640/snakeyaml-CVE-2017-18640-post.jar",
+    "patch_diff": "data/patches/CVE-2017-18640/CVE-2017-18640_da11ddbd91c1f8392ea932b37fa48110fa54ed8c.diff"
+  },
+  {
+    "library_name": "org.yaml.snakeyaml",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2022-25857",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2022-25857/snakeyaml-CVE-2022-25857-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2022-25857/snakeyaml-CVE-2022-25857-post.jar",
+    "patch_diff": "data/patches/CVE-2022-25857/CVE-2022-25857_838a6d5b42.diff"
+  },
+  {
+    "library_name": "org.yaml.snakeyaml",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2022-38752",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2022-38752/snakeyaml-CVE-2022-38752-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2022-38752/snakeyaml-CVE-2022-38752-post.jar",
+    "patch_diff": "data/patches/CVE-2022-38752/CVE-2022-38752_72dfa9f1074abe2b8a6c8776bee4476b0aed02e3.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-22060",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-22060/spring-core-CVE-2021-22060-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-22060/spring-core-CVE-2021-22060-post.jar",
+    "patch_diff": "data/patches/CVE-2021-22060/CVE-2021-22060_99c7608ffe726fea4d6a1dce30005a8273cb305e.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-22096",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-22096/spring-core-CVE-2021-22096-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-22096/spring-core-CVE-2021-22096-post.jar",
+    "patch_diff": "data/patches/CVE-2021-22096/CVE-2021-22096_90fdcf88d832eb6d8f635d3aa727c762b273845b.diff"
+  },
+  {
+    "library_name": "org.apache.commons.commons-text",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2022-42889",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2022-42889/commons-text-CVE-2022-42889-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2022-42889/commons-text-CVE-2022-42889-post.jar",
+    "patch_diff": "data/patches/CVE-2022-42889/CVE-2022-42889_b9b40b903e2d1f9935039803c9852439576780ea.diff"
+  },
+  {
+    "library_name": "org.apache.commons.commons-io",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-29425",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-29425/commons-io-CVE-2021-29425-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-29425/commons-io-CVE-2021-29425-post.jar",
+    "patch_diff": "data/patches/CVE-2021-29425/CVE-2021-29425_3fd594ceaa84a1bdaf357ace37573b16fd140499.diff"
+  },
+  {
+    "library_name": "org.apache.commons.commons-lang3",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2025-48924",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2025-48924/commons-lang3-CVE-2025-48924-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2025-48924/commons-lang3-CVE-2025-48924-post.jar",
+    "patch_diff": "data/patches/CVE-2025-48924/CVE-2025-48924_b424803abdb2bec818e4fbcb251ce031c22aca53.diff"
+  },
+  {
+    "library_name": "org.apache.velocity.velocity-engine-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-13936",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-13936/velocity-engine-core-CVE-2020-13936-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-13936/velocity-engine-core-CVE-2020-13936-post.jar",
+    "patch_diff": "data/patches/CVE-2020-13936/CVE-2020-13936_f355cec739d4e705e541a149ff2d8806ed565401.diff"
+  },
+  {
+    "library_name": "com.unboundid.unboundid-ldapsdk",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-1000134",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2018-1000134/unboundid-ldapsdk-4.0.5-CVE-2018-1000134-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2018-1000134/unboundid-ldapsdk-4.0.5-CVE-2018-1000134-post.jar",
+    "patch_diff": "data/patches/CVE-2018-1000134/CVE-2018-1000134_8471904a02438c03965d21367890276bc25fa5a6.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-web",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2022-22968",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2022-22968/spring-web-CVE-2022-22968-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2022-22968/spring-web-CVE-2022-22968-post.jar",
+    "patch_diff": "data/patches/CVE-2022-22968/CVE-2022-22968_833e750175349ab4fd502109a8b41af77e25cdea.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-web",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-22243",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-22243/spring-web-CVE-2024-22243-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-22243/spring-web-CVE-2024-22243-post.jar",
+    "patch_diff": "data/patches/CVE-2024-22243/CVE-2024-22243_5f01757f59.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-web",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-22259",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-22259/spring-web-CVE-2024-22259-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-22259/spring-web-CVE-2024-22259-post.jar",
+    "patch_diff": "data/patches/CVE-2024-22259/CVE-2024-22259_5f01757f59.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-web",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-38809",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-38809/spring-web-CVE-2024-38809-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-38809/spring-web-CVE-2024-38809-post.jar",
+    "patch_diff": "data/patches/CVE-2024-38809/CVE-2024-38809_bb17ad8314b81850a939fd265fb53b3361705e85.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-web",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-38820",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-38820/spring-web-CVE-2024-38820-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-38820/spring-web-CVE-2024-38820-post.jar",
+    "patch_diff": "data/patches/CVE-2024-38820/CVE-2024-38820_23656aebc6c7d0f9faff1080981eb4d55eff296c.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-webmvc",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-9878",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-9878/spring-webmvc-CVE-2016-9878-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-9878/spring-webmvc-CVE-2016-9878-post.jar",
+    "patch_diff": "data/patches/CVE-2016-9878/CVE-2016-9878_43bf008fbcd0d7945e2fcd5e30039bc4d74c7a98.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-webmvc",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-5397",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-5397/spring-webmvc-CVE-2020-5397-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-5397/spring-webmvc-CVE-2020-5397-post.jar",
+    "patch_diff": "data/patches/CVE-2020-5397/CVE-2020-5397_d5af966361.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-webmvc",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-5398",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-5398/spring-webmvc-CVE-2020-5398-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-5398/spring-webmvc-CVE-2020-5398-post.jar",
+    "patch_diff": "data/patches/CVE-2020-5398/CVE-2020-5398_88a25596fd.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-webmvc",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-38816",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-38816/spring-webmvc-CVE-2024-38816-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-38816/spring-webmvc-CVE-2024-38816-post.jar",
+    "patch_diff": "data/patches/CVE-2024-38816/CVE-2024-38816_e3b9d6b559.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-webmvc",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-38819",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-38819/spring-webmvc-CVE-2024-38819-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-38819/spring-webmvc-CVE-2024-38819-post.jar",
+    "patch_diff": "data/patches/CVE-2024-38819/CVE-2024-38819_fb7890d73975a3d9e0763e0926df2bd0a608e87e.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-webmvc",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2025-41242",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2025-41242/spring-webmvc-CVE-2025-41242-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2025-41242/spring-webmvc-CVE-2025-41242-post.jar",
+    "patch_diff": "data/patches/CVE-2025-41242/CVE-2025-41242_v6.2.9_to_v6.2.10.diff"
+  },
+  {
+    "library_name": "org.springframework.spring-webmvc",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2026-22737",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2026-22737/spring-webmvc-CVE-2026-22737-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2026-22737/spring-webmvc-CVE-2026-22737-post.jar",
+    "patch_diff": "data/patches/CVE-2026-22737/CVE-2026-22737_v6.2.16_to_v6.2.17.diff"
+  },
+  {
+    "library_name": "commons-beanutils.commons-beanutils",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2014-0114",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2014-0114/commons-beanutils-CVE-2014-0114-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2014-0114/commons-beanutils-CVE-2014-0114-post.jar",
+    "patch_diff": "data/patches/CVE-2014-0114/CVE-2014-0114_1305daab38.diff"
+  },
+  {
+    "library_name": "commons-beanutils.commons-beanutils",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-10086",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-10086/commons-beanutils-CVE-2019-10086-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-10086/commons-beanutils-CVE-2019-10086-post.jar",
+    "patch_diff": "data/patches/CVE-2019-10086/CVE-2019-10086_dd48f4e589462a8cdb1f29bbbccb35d6b0291d58.diff"
+  },
+  {
+    "library_name": "commons-beanutils.commons-beanutils",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2025-48734",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2025-48734/commons-beanutils-CVE-2025-48734-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2025-48734/commons-beanutils-CVE-2025-48734-post.jar",
+    "patch_diff": "data/patches/CVE-2025-48734/CVE-2025-48734_28ad955a1613ed5885870cc7da52093c1ce739dc.diff"
+  },
+  {
+    "library_name": "org.apache.commons.commons-compress",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2012-2098",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2012-2098/commons-compress-CVE-2012-2098-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2012-2098/commons-compress-CVE-2012-2098-post.jar",
+    "patch_diff": "data/patches/CVE-2012-2098/CVE-2012-2098_0600296ab8f8a0bbdfedd483f51b38005eb8e34e.diff"
+  },
+  {
+    "library_name": "org.apache.commons.commons-compress",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-11771",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2018-11771/commons-compress-CVE-2018-11771-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2018-11771/commons-compress-CVE-2018-11771-post.jar",
+    "patch_diff": "data/patches/CVE-2018-11771/CVE-2018-11771_a41ce6892cb0590b2e658704434ac0dbcb6834c8.diff"
+  },
+  {
+    "library_name": "org.apache.commons.commons-compress",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-1324",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2018-1324/commons-compress-CVE-2018-1324-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2018-1324/commons-compress-CVE-2018-1324-post.jar",
+    "patch_diff": "data/patches/CVE-2018-1324/CVE-2018-1324_2a2f1dc48e22a34ddb72321a4db211da91aa933b.diff"
+  },
+  {
+    "library_name": "org.apache.commons.commons-compress",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-35515",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-35515/commons-compress-CVE-2021-35515-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-35515/commons-compress-CVE-2021-35515-post.jar",
+    "patch_diff": "data/patches/CVE-2021-35515/CVE-2021-35515_3fe6b42110dc56d0d6fe0aaf80cfecb8feea5321.diff"
+  },
+  {
+    "library_name": "org.apache.commons.commons-compress",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2023-42503",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2023-42503/commons-compress-CVE-2023-42503-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2023-42503/commons-compress-CVE-2023-42503-post.jar",
+    "patch_diff": "data/patches/CVE-2023-42503/CVE-2023-42503_ec5883b518ebc09fea66e1a44ba3d8d1ca60778e.diff"
+  },
+  {
+    "library_name": "org.apache.commons.commons-compress",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-25710",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-25710/commons-compress-CVE-2024-25710-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-25710/commons-compress-CVE-2024-25710-post.jar",
+    "patch_diff": "data/patches/CVE-2024-25710/CVE-2024-25710_8a9a5847c04ae39a1d45b365f8bb82022466067d.diff"
+  },
+  {
+    "library_name": "org.apache.commons.commons-compress",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-26308",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-26308/commons-compress-CVE-2024-26308-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-26308/commons-compress-CVE-2024-26308-post.jar",
+    "patch_diff": "data/patches/CVE-2024-26308/CVE-2024-26308_90a4d8b3e6bc261af0196ea356f974111001fd15.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-http",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2017-7656",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2017-7656/jetty-http-CVE-2017-7656-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2017-7656/jetty-http-CVE-2017-7656-post.jar",
+    "patch_diff": "data/patches/CVE-2017-7656/CVE-2017-7656_a285deea42fcab60d9edcf994e458c238a348b55.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-http",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2017-7657",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2017-7657/jetty-http-CVE-2017-7657-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2017-7657/jetty-http-CVE-2017-7657-pre.jar",
+    "patch_diff": "data/patches/CVE-2017-7657/CVE-2017-7657_a285deea42fcab60d9edcf994e458c238a348b55.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-http",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-6763",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-6763/jetty-http-CVE-2024-6763-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-6763/jetty-http-CVE-2024-6763-pre.jar",
+    "patch_diff": "data/patches/CVE-2024-6763/CVE-2024-6763_PR12012.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-http",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2025-11143",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2025-11143/jetty-http-CVE-2025-11143-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2025-11143/jetty-http-CVE-2025-11143-pre.jar",
+    "patch_diff": "data/patches/CVE-2025-11143/CVE-2025-11143_PR14013.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-servlet",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-10246",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-10246/jetty-servlet-CVE-2019-10246-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-10246/jetty-servlet-CVE-2019-10246-post.jar",
+    "patch_diff": "data/patches/CVE-2019-10246/CVE-2019-10246_3d028ab2ca76086a742bac7409a3620e81ec4791.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-server",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2011-4461",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2011-4461/jetty-server-CVE-2011-4461-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2011-4461/jetty-server-CVE-2011-4461-post.jar",
+    "patch_diff": "data/patches/CVE-2011-4461/CVE-2011-4461_085c79d7d6cfbccc02821ffdb64968593df3e0bf.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-server",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-4800",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-4800/jetty-server-CVE-2016-4800-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-4800/jetty-server-CVE-2016-4800-post.jar",
+    "patch_diff": "data/patches/CVE-2016-4800/CVE-2016-4800_97af3d663fd22343129e8364d601640649d9eaea.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-server",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-12538",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2018-12538/jetty-server-CVE-2018-12538-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2018-12538/jetty-server-CVE-2018-12538-post.jar",
+    "patch_diff": "data/patches/CVE-2018-12538/CVE-2018-12538_a0b8321ef452dddff9bc6c14e3ac0108239bfa2c.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-server",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-12538",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-10241/jetty-server-CVE-2019-10241-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-10241/jetty-server-CVE-2019-10241-post.jar",
+    "patch_diff": "data/patches/CVE-2019-10241/CVE-2019-10241_ca77bd384a2970cabbbdab25cf6251c6fb76cd21.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-server",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-12538",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-10247/jetty-server-CVE-2019-10247-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-10247/jetty-server-CVE-2019-10247-post.jar",
+    "patch_diff": "data/patches/CVE-2019-10247/CVE-2019-10247_a15534d72c0c8d84cb821c767343a91584a4fecb.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-server",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-17632",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-17632/jetty-server-CVE-2019-17632-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-17632/jetty-server-CVE-2019-17632-post.jar",
+    "patch_diff": "data/patches/CVE-2019-17632/CVE-2019-17632_cf0df6e3ffdcd64d607a35488edb5b0b75350d33.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-server",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-28165",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-28165/jetty-server-CVE-2021-28165-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-28165/jetty-server-CVE-2021-28165-post.jar",
+    "patch_diff": "data/patches/CVE-2021-28165/CVE-2021-28165_af289dcaedcddcc6b23bc73ddc20363c34338412.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-server",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-34428",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-34428/jetty-server-CVE-2021-34428-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-34428/jetty-server-CVE-2021-34428-post.jar",
+    "patch_diff": "data/patches/CVE-2021-34428/CVE-2021-34428_087f486b4461746b4ded45833887b3ccb136ee85.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-server",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2023-26049",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2023-26049/jetty-server-CVE-2023-26049-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2023-26049/jetty-server-CVE-2023-26049-post.jar",
+    "patch_diff": "data/patches/CVE-2023-26049/CVE-2023-26049_98baae129e.diff"
+  },
+  {
+    "library_name": "org.eclipse.jetty.jetty-server",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-13009",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-13009/jetty-server-CVE-2024-13009-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-13009/jetty-server-CVE-2024-13009-post.jar",
+    "patch_diff": "data/patches/CVE-2024-13009/CVE-2024-13009_e3fa9466633db6bf36e0eb0d17e3de166c788ede.diff"
+  },
+  {
+    "library_name": "org.bouncycastle.bcprov-jdk15on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2015-6644",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2015-6644/bcprov-jdk15on-CVE-2015-6644-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2015-6644/bcprov-jdk15on-CVE-2015-6644-post.jar",
+    "patch_diff": "data/patches/CVE-2015-6644/CVE-2015-6644_9bc10bbaa9620d691c58e2b37f31f0d31ceea61f.diff"
+  },
+  {
+    "library_name": "org.bouncycastle.bcprov-jdk15on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-1000341",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-1000341/bcprov-jdk15on-CVE-2016-1000341-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-1000341/bcprov-jdk15on-CVE-2016-1000341-post.jar",
+    "patch_diff": "data/patches/CVE-2016-1000341/CVE-2016-1000341_acaac81f96fec91ab45bd0412beaf9c3acd8defa.diff"
+  },
+  {
+    "library_name": "org.bouncycastle.bcprov-jdk15on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-1000342",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-1000342/bcprov-jdk15on-CVE-2016-1000342-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-1000342/bcprov-jdk15on-CVE-2016-1000342-post.jar",
+    "patch_diff": "data/patches/CVE-2016-1000342/CVE-2016-1000342_843c2e60f67d71faf81d236f448ebbe56c62c647.diff"
+  },
+  {
+    "library_name": "org.bouncycastle.bcprov-jdk15on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-1000343",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-1000343/bcprov-jdk15on-CVE-2016-1000343-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-1000343/bcprov-jdk15on-CVE-2016-1000343-post.jar",
+    "patch_diff": "data/patches/CVE-2016-1000343/CVE-2016-1000343_50a53068c094d6cff37659da33c9b4505becd389.diff"
+  },
+  {
+    "library_name": "org.bouncycastle.bcprov-jdk15on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-1000345",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-1000345/bcprov-jdk15on-CVE-2016-1000345-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-1000345/bcprov-jdk15on-CVE-2016-1000345-post.jar",
+    "patch_diff": "data/patches/CVE-2016-1000345/CVE-2016-1000345_21dcb3d9744c83dcf2ff8fcee06dbca7bfa4ef35.diff"
+  },
+  {
+    "library_name": "org.bouncycastle.bcprov-jdk15on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-1000344",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-1000344/bcprov-jdk15on-CVE-2016-1000344-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-1000344/bcprov-jdk15on-CVE-2016-1000344-post.jar",
+    "patch_diff": "data/patches/CVE-2016-1000344/9385b0ebd277724b167fe1d1456e3c112112be1f.diff"
+  },
+  {
+    "library_name": "org.bouncycastle.bcprov-jdk15on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-1000346",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-1000346/bcprov-jdk15on-CVE-2016-1000346-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-1000346/bcprov-jdk15on-CVE-2016-1000346-post.jar",
+    "patch_diff": "data/patches/CVE-2016-1000346/CVE-2016-1000346_1127131c89021612c6eefa26dbe5714c194e7495.diff"
+  },
+  {
+    "library_name": "org.bouncycastle.bcprov-jdk15on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-1000352",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-1000352/bcprov-jdk15on-CVE-2016-1000352-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-1000352/bcprov-jdk15on-CVE-2016-1000352-post.jar",
+    "patch_diff": "data/patches/CVE-2016-1000352/9385b0ebd277724b167fe1d1456e3c112112be1f.diff"
+  },
+  {
+    "library_name": "org.bouncycastle.bcprov-jdk15on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-17359",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-17359/bcprov-jdk15on-CVE-2019-17359-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-17359/bcprov-jdk15on-CVE-2019-17359-post.jar",
+    "patch_diff": "data/patches/CVE-2019-17359/CVE-2019-17359_b1bc75254f5fea633a49a751a1a7339056f97856.diff"
+  },
+  {
+    "library_name": "org.bouncycastle.bcprov-jdk15on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-15522",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-15522/bcprov-jdk15on-CVE-2020-15522-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-15522/bcprov-jdk15on-CVE-2020-15522-post.jar",
+    "patch_diff": "data/patches/CVE-2020-15522/CVE-2020-28052_97578f9b7ed277e6ecb58834e85e3d18385a4219.diff"
+  },
+  {
+    "library_name": "org.bouncycastle.bcprov-jdk15on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-26939",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-26939/bcprov-jdk15on-CVE-2020-26939-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-26939/bcprov-jdk15on-CVE-2020-26939-post.jar",
+    "patch_diff": "data/patches/CVE-2020-26939/CVE-2020-26939_930f8b274c4f1f3a46e68b5441f1e7fadb57e8c1.diff"
+  },
+  {
+    "library_name": "org.bouncycastle.bcprov-jdk15on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-28052",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-28052/bcprov-jdk15on-CVE-2020-28052-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-28052/bcprov-jdk15on-CVE-2020-28052-post.jar",
+    "patch_diff": "data/patches/CVE-2020-28052/CVE-2020-28052_97578f9b7ed277e6ecb58834e85e3d18385a4219.diff"
+  },
+  {
+    "library_name": "org.codehaus.groovy.groovy-all",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-17521",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-17521/bcprov-jdk15on-CVE-2020-17521-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-17521/bcprov-jdk15on-CVE-2020-17521-post.jar",
+    "patch_diff": "data/patches/CVE-2020-17521/CVE-2020-17521_98dc5d713926cd81b006c510a1546ccd520fe17f.diff"
+  },
+  {
+    "library_name": "com.tom-roush.pdfbox-android",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-0228",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-0228/pdfbox-android-CVE-2019-0228-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-0228/pdfbox-android-CVE-2019-0228-post.jar",
+    "patch_diff": "data/patches/CVE-2019-0228/CVE-2019-0228_e5232887e684aeffc37ebb25ee8953e43d95c77c.diff"
+  },
+  {
+    "library_name": "bcprov-jdk18on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2023-33201",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2023-33201/bcprov-jdk18on-CVE-2023-33201-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2023-33201/bcprov-jdk18on-CVE-2023-33201-post.jar",
+    "patch_diff": "data/patches/CVE-2023-33201/CVE-2023-33201_e8c409a8389c815ea3fda5e8b94c92fdfe583bcc.diff"
+  },
+  {
+    "library_name": "bcprov-jdk18on",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2024-29857",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2024-29857/bcprov-jdk18on-CVE-2024-29857-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2024-29857/bcprov-jdk18on-CVE-2024-29857-post.jar",
+    "patch_diff": "data/patches/CVE-2024-29857/CVE-2024-29857_fee80dd230e7fba132d03a34f1dd1d6aae0d0281.diff"
+  },
+  {
+    "library_name": "com.itextpdf.itextpdf",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2017-9096-2",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2017-9096-2/itextpdf-CVE-2017-9096-2-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2017-9096-2/itextpdf-CVE-2017-9096-2-post.jar",
+    "patch_diff": "data/patches/CVE-2017-9096-2/CVE-2017-9096-2_ad38371c396ac5ffbfb28056809e8ffaa5a18ccd.diff"
+  },
+  {
+    "library_name": "org.apache.tika.tika-parsers",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-6809",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-6809/tika-parsers-CVE-2016-6809-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-6809/tika-parsers-CVE-2016-6809-post.jar",
+    "patch_diff": "data/patches/CVE-2016-6809/CVE-2016-6809_8a68b5d474205cc91cbbb610d4a1c05af57f0610.diff"
+  },
+  {
+    "library_name": "org.apache.tika.tika-parsers",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-17197",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2018-17197/tika-parsers-CVE-2018-17197-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2018-17197/tika-parsers-CVE-2018-17197-post.jar",
+    "patch_diff": "data/patches/CVE-2018-17197/CVE-2018-17197_0c49c851979163334ea05cbebdd11ff87feba62d.diff"
+  },
+  {
+    "library_name": "org.apache.tika.tika-parsers",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-10093",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-10093/tika-parsers-CVE-2019-10093-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-10093/tika-parsers-CVE-2019-10093-post.jar",
+    "patch_diff": "data/patches/CVE-2019-10093/CVE-2019-10093_81c21ab0aac6b3e4102a1a8906c8c7eab6f96dae.diff"
+  },
+  {
+    "library_name": "org.apache.tika.tika-parsers",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2025-54988",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2025-54988/tika-parsers-CVE-2025-54988-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2025-54988/tika-parsers-CVE-2025-54988-post.jar",
+    "patch_diff": "data/patches/CVE-2025-54988/CVE-2025-54988_b9b3f2bd4e.diff"
+  },
+  {
+    "library_name": "com.github.junrar.junrar",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2018-12418",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2018-12418/junrar-CVE-2018-12418-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2018-12418/junrar-CVE-2018-12418-post.jar",
+    "patch_diff": "data/patches/CVE-2018-12418/CVE-2018-12418_ad8d0ba8e155630da8a1215cee3f253e0af45817.diff"
+  },
+  {
+    "library_name": "com.github.junrar.junrar",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2022-23596",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2022-23596/junrar-CVE-2022-23596-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2022-23596/junrar-CVE-2022-23596-post.jar",
+    "patch_diff": "data/patches/CVE-2022-23596/CVE-2022-23596_7b16b3d90b91445fd6af0adfed22c07413d4fab7.diff"
+  },
+  {
+    "library_name": "com.github.junrar.junrar",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2026-28208",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2026-28208/junrar-CVE-2026-28208-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2026-28208/junrar-CVE-2026-28208-post.jar",
+    "patch_diff": "data/patches/CVE-2026-28208/CVE-2026-28208_947ff1d33f00f940aa68ae2593500291d799d954.diff"
+  },
+  {
+    "library_name": "org.apache.jackrabbit.jackrabbit-webdav",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2015-1833",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2015-1833/jackrabbit-webdav-CVE-2015-1833-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2015-1833/jackrabbit-webdav-CVE-2015-1833-post.jar",
+    "patch_diff": "data/patches/CVE-2015-1833/CVE-2015-1833_4fee7534a6c12d3d0bf79d6d991c019fba4dd017.diff"
+  },
+  {
+    "library_name": "org.apache.jackrabbit.jackrabbit-webdav",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2016-6801",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2016-6801/jackrabbit-webdav-CVE-2016-6801-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2016-6801/jackrabbit-webdav-CVE-2016-6801-post.jar",
+    "patch_diff": "data/patches/CVE-2016-6801/CVE-2016-6801_eae001a54aae9c243ac06b5c8f711b2cb203870.diff"
+  },
+  {
+    "library_name": "org.apache.openjpa.openjpa-lib",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2013-1768",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2013-1768/openjpa-lib-CVE-2013-1768-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2013-1768/openjpa-lib-CVE-2013-1768-post.jar",
+    "patch_diff": "data/patches/CVE-2013-1768/CVE-2013-1768_01bc0d257b38743372af91cb88269524634db7d3.diff"
+  },
+  {
+    "library_name": "org.jasypt.jasypt",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2014-9970",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2014-9970/jasypt-CVE-2014-9970-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2014-9970/jasypt-CVE-2014-9970-post.jar",
+    "patch_diff": "data/patches/CVE-2014-9970/CVE-2014-9970_de86f6f6.diff"
+  },
+  {
+    "library_name": "org.apache.velocity.velocity-engine-core",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2020-13936",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2020-13936/velocity-engine-core-CVE-2020-13936-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2020-13936/velocity-engine-core-CVE-2020-13936-post.jar",
+    "patch_diff": "data/patches/CVE-2020-13936/CVE-2020-13936_f355cec739d4e705e541a149ff2d8806ed565401.diff"
+  },
+  {
+    "library_name": "org.apache.xmlbeans.xmlbeans",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2021-23926",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2021-23926/xmlbeans-CVE-2021-23926-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2021-23926/xmlbeans-CVE-2021-23926-post.jar",
+    "patch_diff": "data/patches/CVE-2021-23926/CVE-2021-23926_80cb805eb1488ba3a16c427866fa8ae1f52ff0c5.diff"
+  },
+  {
+    "library_name": "com.mchange.c3p0",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2019-5427",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2019-5427/c3p0-CVE-2019-5427-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2019-5427/c3p0-CVE-2019-5427-post.jar",
+    "patch_diff": "data/patches/CVE-2019-5427/CVE-2026-27830_e14cbd8166e423e2e9a9d6f08b2add3433492d6e.diff"
+  },
+  {
+    "library_name": "com.mchange.c3p0",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2026-27830",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2026-27830/c3p0-CVE-2026-27830-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2026-27830/c3p0-CVE-2026-27830-post.jar",
+    "patch_diff": "data/patches/CVE-2026-27830/CVE-2026-27830_e14cbd8166e423e2e9a9d6f08b2add3433492d6e.diff"
+  },
+  {
+    "library_name": "xerces.xercesImpl",
+    "aliases": [
+      
+    ],
+    "cve_id": "CVE-2013-4002",
+    "affected_versions": [
+      
+    ],
+    "pre_patch_jar": "data/patches/CVE-2013-4002/xercesImpl-CVE-2013-4002-pre.jar",
+    "post_patch_jar": "data/patches/CVE-2013-4002/xercesImpl-CVE-2013-4002-post.jar",
+    "patch_diff": "data/patches/CVE-2013-4002/CVE-2013-4002_632a518a93.diff"
+  }
+]

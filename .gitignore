@@ -1,0 +1,83 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Runtime logs
+*.log
+log.txt
+LibHunter/log.txt
+
+# Runtime outputs / temp artifacts
+outputs/
+.tmp_tests/
+storage/
+
+# Project cache artifacts
+data/lib_pickles_cache
+data/libhunter_tpl_cache
+data/patches
+data/phunter_soot_cache
+data/tpl_dex
+
+# Binary test inputs
+inputs/*.apk
+
+# Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
+
+# Local tool state
+.codex
+
+# libloom
+libloom_upstream/
+
+# TPL-CVEs
+TPL-CVEs/
+
+# PHunter
+PHunter/android-31
+PHunter/lib
+PHunter/META-INF
+PHunter/real-sample
+PHunter/sample
+PHunter/src
+PHunter/symbolicExec
+PHunter/target
+PHunter/LICENSE
+PHunter/PHunter-old.jar
+PHunter/pom.xml
+PHunter/README.md
+
+# LibHunter
+LibHunter/data/
+LibHunter/libs/

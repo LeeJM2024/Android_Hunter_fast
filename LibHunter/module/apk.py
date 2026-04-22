@@ -1,0 +1,556 @@
+# 构建apk对象
+import datetime
+import hashlib
+import os
+import re
+
+from androguard.core.analysis.analysis import Analysis, DVMBasicBlock, MethodAnalysis
+from androguard.core.bytecodes.apk import APK
+from androguard.core.bytecodes.dvm import DalvikVMFormat, EncodedMethod
+from util import valid_method_name, toMillisecond
+
+filter_record_limit = 10
+abstract_method_weight = 3 
+APK_PICKLE_SCHEMA_VERSION = 3
+APK_SECOND_LAYER_SCHEMA_VERSION = 1
+APK_THIRD_LAYER_SCHEMA_VERSION = 3
+
+
+def _get_method_full_name(method: EncodedMethod) -> str:
+    """兼容不同 androguard 版本的 EncodedMethod 命名接口。"""
+    full_name = getattr(method, "full_name", None)
+    if full_name:
+        return full_name
+    try:
+        return f"{method.get_class_name()}->{method.get_name()}{method.get_descriptor()}"
+    except Exception:
+        return str(method)
+
+
+def _extract_invoke_api_token(raw_line: str) -> str:
+    if not raw_line:
+        return ""
+    invoke_info = raw_line[raw_line.find("L"):] if "L" in raw_line else raw_line
+    normalized = (
+        invoke_info.replace("->", ".")
+        .replace("/", ".")
+        .replace(";", ".")
+        .replace("(", ".")
+        .replace(")", ".")
+        .replace("$", ".")
+        .lower()
+    )
+    parts = [p for p in re.findall(r"[a-z0-9_]+", normalized) if p]
+    if len(parts) < 2:
+        return ""
+    if parts[0].startswith("l") and len(parts[0]) > 1:
+        head = parts[0][1:]
+        if head in {"java", "javax", "android", "kotlin", "org", "com", "dalvik"}:
+            parts[0] = head
+    return ".".join(parts[:4])
+
+class Apk(object):
+
+    def __init__(self, apk_path, logger):
+        self.LOGGER = logger
+        self.schema_version = APK_PICKLE_SCHEMA_VERSION
+        self.apk_name = None  
+        self.source_path = str(apk_path)
+
+        self.classes_dict = dict()  # Record all the class information in the apk
+        self.external_api_tokens = set()
+        self.app_filter = dict()
+        self.android_jars = self.read_android_jars()
+        self.safe_summary = {}
+        self.second_layer_schema_version = APK_SECOND_LAYER_SCHEMA_VERSION
+        self.second_layer_summary = {}
+        self.second_layer_static_meta = {}
+        self.third_layer_schema_version = APK_THIRD_LAYER_SCHEMA_VERSION
+        self.third_layer_summary = {}
+        self._candidate_index_cache = None
+        self.libloom_profile_meta = {}
+        self.libloom_candidate_summary = {}
+        self.condition_jump_ins = [
+            'if-eq',  # == Jump if equal to a specific value
+            'if-ne',  # != Jump if not equal to a specific value
+            'if-lt',  # < Jump if less than a specific value
+            'if-ge',  # >= Jump if greater than or equal to a specific value
+            'if-gt',  # > Jump if greater than a specific value
+            'if-le',  # <= Jump if less than or equal to a specific value
+            'if-eqz',  # ==0 Jump if equal to zero
+            'if-nez',  # !=0 Jump if not equal to zero
+            'if-ltz',  # <0 Jump if less than zero
+            'if-gez',  # >=0 Jump if greater than or equal to zero
+            'if-gtz',  # >0 Jump if greater than zero
+            'if-lez'  # <=0 Jump if less than or equal to zero
+        ]
+        self.half_condition_jump_ins = [
+            'if-eq',  # == Jump if equal to a specific value
+            'if-lt',  # < Jump if less than a specific value
+            'if-le',  # <= Jump if less than or equal to a specific value
+            'if-eqz',  # ==0 Jump if equal to zero
+            'if-ltz',  # <0 Jump if less than zero
+            'if-lez'  # <=0 Jump if less than or equal to zero
+        ]
+
+        # Parses the dex file corresponding to the lib when initializing the ThirdLib object.
+        self.LOGGER.debug("Starting to parse %s ..." , os.path.basename(apk_path))
+        self._parse_apk(apk_path)
+        self.LOGGER.debug("%s parsing complete", os.path.basename(apk_path))
+        self._build_safe_summary()
+        self._build_second_layer_summary()
+        self._build_third_layer_summary()
+
+    def _build_safe_summary(self):
+        interface_classes = 0
+        concrete_classes = 0
+        total_opcode_weight = 0
+        for class_info in self.classes_dict.values():
+            if len(class_info) == 2:
+                interface_classes += 1
+                total_opcode_weight += len(class_info[0]) * abstract_method_weight
+            elif len(class_info) > 2:
+                concrete_classes += 1
+                total_opcode_weight += int(class_info[2])
+        self.safe_summary = {
+            "schema_version": APK_PICKLE_SCHEMA_VERSION,
+            "second_layer_schema_version": APK_SECOND_LAYER_SCHEMA_VERSION,
+            "interface_classes": int(interface_classes),
+            "concrete_classes": int(concrete_classes),
+            "total_classes": int(interface_classes + concrete_classes),
+            "total_opcode_weight": int(total_opcode_weight),
+            "libloom_profile_meta": dict(self.libloom_profile_meta),
+            "libloom_candidate_summary": dict(self.libloom_candidate_summary),
+        }
+
+    def _build_second_layer_summary(self):
+        interface_classes = 0
+        concrete_classes = 0
+        class_weights = {}
+        class_modules = {}
+        module_weights = {}
+        for class_name, class_info in self.classes_dict.items():
+            if len(class_info) == 2:
+                interface_classes += 1
+                class_weights[class_name] = int(len(class_info[0]) * abstract_method_weight)
+            elif len(class_info) > 2:
+                concrete_classes += 1
+                class_weights[class_name] = int(class_info[2])
+            module_key = ".".join(class_name.split(".")[:-1]) if "." in class_name else class_name
+            class_modules[class_name] = module_key
+            module_weights[module_key] = int(module_weights.get(module_key, 0)) + int(class_weights.get(class_name, 0))
+        self.second_layer_summary = {
+            "schema_version": APK_SECOND_LAYER_SCHEMA_VERSION,
+            "total_classes": int(len(self.classes_dict)),
+            "interface_classes": int(interface_classes),
+            "concrete_classes": int(concrete_classes),
+            "class_weights": class_weights,
+            "class_modules": class_modules,
+            "module_weights": module_weights,
+        }
+        self.second_layer_static_meta = {
+            "schema_version": APK_SECOND_LAYER_SCHEMA_VERSION,
+            "class_count": int(len(self.classes_dict)),
+            "module_count": int(len(module_weights)),
+        }
+
+    def _build_third_layer_summary(self):
+        class_proto_sketch = {}
+        for class_name, class_info in (self.classes_dict or {}).items():
+            if len(class_info) == 2:
+                class_proto_sketch[class_name] = {
+                    "interface": True,
+                    "method_count": int(len(class_info[0]) if isinstance(class_info[0], (list, tuple)) else 0),
+                    "field_count": 0,
+                }
+            else:
+                method_count = 0
+                field_count = 0
+                if len(class_info) > 3 and isinstance(class_info[3], dict):
+                    method_count = len(class_info[3])
+                if len(class_info) > 5 and isinstance(class_info[5], (list, tuple)):
+                    field_count = len(class_info[5])
+                class_proto_sketch[class_name] = {
+                    "interface": False,
+                    "method_count": int(method_count),
+                    "field_count": int(field_count),
+                }
+        self.third_layer_summary = {
+            "schema_version": APK_THIRD_LAYER_SCHEMA_VERSION,
+            "class_proto_sketch": class_proto_sketch,
+            "sad_only": True,
+            "family_graph_bridge": {
+                "schema_version": APK_THIRD_LAYER_SCHEMA_VERSION,
+                "candidate_index_ready": True,
+            },
+        }
+
+    def read_android_jars(self):
+        clz = []
+        import os as _os
+        _libs_dir = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'libs')
+        _jar_txt = _os.environ.get("LH_ANDROID_JAR_TXT", _os.path.join(_libs_dir, 'androidJar.txt'))
+        if not _os.path.exists(_jar_txt):
+            self.LOGGER.warning(
+                "androidJar list not found: %s ; fallback to empty android class set.",
+                _jar_txt,
+            )
+            return clz
+        with open(_jar_txt, encoding="utf-8") as f:
+            for line in f.readlines():
+                clz.append(line.strip())
+        return clz
+
+    def _parse_apk(self, apk_path):
+        self.apk_name = os.path.basename(apk_path)
+        time_start = datetime.datetime.now()
+        try:
+            apk_obj = APK(apk_path)
+        except Exception as e:
+            print(e)
+            return
+        time_end = datetime.datetime.now()
+        self.LOGGER.debug("apk decompilation complete, time: %d ms", toMillisecond(time_start, time_end))
+
+        time_start = datetime.datetime.now()
+        for dex in apk_obj.get_all_dex():
+            try:
+                dex_obj = DalvikVMFormat(dex)
+                analysis_obj = Analysis(dex_obj)
+            except Exception:
+                return
+
+            for cls in dex_obj.get_classes():
+                class_name = cls.get_name().replace("/", ".")[1:-1]
+                class_name_short = class_name[class_name.rfind(".") + 1:]
+                if class_name_short.startswith("R$"):  
+                    continue
+
+                class_info_list = []
+                method_num = 0  
+                class_opcode_num = 0  
+                class_filter = {}  
+                class_method_md5_list = []
+                class_method_info_dict = {}
+                class_method_sigs = []
+                class_field_sigs = []
+                class_desc = ''
+
+                super_class_name = cls.get_superclassname()
+                if super_class_name.startswith("Ljava/"):
+                    class_desc += super_class_name
+                elif super_class_name in self.android_jars:
+                    class_desc += super_class_name
+                elif super_class_name != "":
+                    class_desc += "Other"
+
+                interface_class_names = cls.get_interfaces()
+                for interface_class_name in interface_class_names:
+                    if interface_class_name.startswith("Ljava/"):
+                        class_desc += interface_class_name
+                    elif interface_class_name in self.android_jars:
+                        class_desc += interface_class_name
+                    else:
+                        class_desc += "Other"
+
+                class_access_flags = cls.get_access_flags_string()
+
+                # print(class_access_flags)
+                # if class_access_flags == "0x0" or class_access_flags.find("public") != -1:
+                #     class_desc += "public "
+                # if class_access_flags.find("static") != -1:
+                #     class_desc += "static "
+                # if class_access_flags.find("final") != -1:
+                #     class_desc += "final "
+                # if class_access_flags.find("private") != -1:
+                #     class_desc += "private "
+
+                JAVA_BASIC_TYPR_DICT = {"B": 4, "S": 5, "I": 6, "J": 7, "F": 8, "D": 9, "Z": 10, "C": 11}
+                JAVA_BASIC_TYPR_ARR_DICT = {"[B": 13, "[S": 14, "[I": 15, "[J": 16, "[F": 17, "[D": 18, "[Z": 19,
+                                            "[C": 20}
+                RETURN_JAVA_BASIC_TYPR_DICT = {"B": 4, "S": 5, "I": 6, "J": 7, "F": 8, "D": 9, "Z": 10, "C": 11,
+                                               "V": 12}
+                if len(cls.get_fields()) == 0:  
+                    class_filter[7] = 1
+                else:
+                    for EncodedField_obj in cls.get_fields():
+
+                        field_access_flag = EncodedField_obj.get_access_flags_string()
+                        if 'synthetic' in field_access_flag:
+                            continue
+                        field_des = EncodedField_obj.get_descriptor()
+                        my_field_des = ''
+
+                        if field_access_flag.find("static") != -1:
+                            my_field_des += "static "
+
+                        if field_des.startswith("Ljava/"):
+                            my_field_des += field_des[0:field_des.rfind("/")]
+                        elif field_des in self.android_jars:
+                            my_field_des += field_des[0:field_des.rfind("/")]
+                        elif field_des in JAVA_BASIC_TYPR_DICT:
+                            my_field_des += field_des
+                        elif field_des.startswith("[Ljava/"):
+                            my_field_des += "[Ljava/"
+                        elif field_des in JAVA_BASIC_TYPR_ARR_DICT:
+                            my_field_des += field_des
+                        elif field_des.startswith("["):
+                            my_field_des += "Array"
+                        else:
+                            my_field_des += "Other"
+
+                        class_field_sigs.append(my_field_des)
+
+                for method in cls.get_methods():
+                    method_full_name = _get_method_full_name(method)
+
+                    if method_full_name.find("<init>") != -1 or method_full_name.find("<clinit>") != -1:
+                        continue
+                    
+                    # 忽略编译器隐式生成的函数
+                    method_name_only = method.get_name()
+                    if (method_name_only.startswith("access$") or  # 内部类访问方法
+                        method_name_only.startswith("$") or        # Lambda表达式生成的方法
+                        method_name_only.find("$") != -1 and method_name_only.find("lambda$") != -1 or  # Lambda方法
+                        method_name_only.startswith("valueOf") and "enum" in cls.get_access_flags_string() or  # 枚举valueOf方法
+                        method_name_only == "values" and "enum" in cls.get_access_flags_string() or  # 枚举values方法
+                        method_name_only.find("$switch$") != -1 or  # switch语句优化生成的方法
+                        method_name_only.startswith("bridge$") or   # 桥接方法
+                        method_name_only.find("$serialVersionUID") != -1):  # 序列化相关
+                        continue
+
+                    method_descriptor = ""
+
+                    # Each method sets two integer values m, n, which are used to calculate the subscripts of the current combination of method parameters and return value features in the Bloom filter
+                    method_info = method.get_descriptor()
+                    method_return_value = method_info[method_info.rfind(")") + 1:]
+
+                    if method_return_value.startswith("Ljava/lang/Object"):
+                        method_descriptor += "Ljava/lang/Object/"
+                    elif method_return_value.startswith("Ljava/lang/String"):
+                        method_descriptor += "Ljava/lang/String/"
+                    elif method_return_value.startswith("Ljava/"):
+                        # method_descriptor += method_return_value[0:method_return_value.rfind("/")]
+                        method_descriptor += "Ljava/"
+                    elif method_return_value in self.android_jars:
+                        method_descriptor += method_return_value[0:method_return_value.rfind("/")]
+                    elif method_return_value in RETURN_JAVA_BASIC_TYPR_DICT:
+                        method_descriptor += method_return_value
+                    elif method_return_value.startswith("[Ljava/"):
+                        method_descriptor += "[Ljava/"
+                    elif method_return_value in JAVA_BASIC_TYPR_ARR_DICT:
+                        m = JAVA_BASIC_TYPR_ARR_DICT[method_return_value] + 1
+                        method_descriptor += method_return_value
+                    elif method_return_value.startswith("["):
+                        method_descriptor += "Array"
+                    else:
+                        method_descriptor += "X"
+                    method_descriptor = "{" + method_descriptor + "}"
+                    method_access_flags = method.get_access_flags_string()
+
+                    if method_access_flags.find("synchronized") != -1:
+                        method_descriptor = "{synchronized}" + method_descriptor
+
+                    if method_full_name.find("<init>") != -1:
+                        method_descriptor = "{<init>}" + method_descriptor
+
+                    # Record method parameter types
+                    method_param_info = method_info[method_info.find("(") + 1:method_info.find(")")]
+                    param_split = method_param_info.split(" ")
+                    # Information on each parameter of the statistical method
+                    if method_param_info != "":
+                        method_param_des = []
+                        for parm in param_split:
+                            if parm.startswith("Ljava/"):
+                                method_param_des.append("{Ljava/}")
+                            elif parm in self.android_jars:
+                                method_param_des.append("{" + parm + "}")
+                            elif parm in ["B", "S", "I", "J", "F", "D", "Z", "C"]:
+                                method_param_des.append('{' + parm + "}")
+                            elif parm.startswith("["):
+                                method_param_des.append("{Array}")
+                            else:
+                                method_param_des.append("{X}")
+                        # Writes the method parameter information into the method's descriptor, sorted by dictionary
+                        for parm in method_param_des:
+                            method_descriptor = method_descriptor + parm
+
+
+                    class_method_sigs.append(method_descriptor)
+
+                    method_name = valid_method_name(method_full_name)
+
+                    method_info_list = []
+
+                    if method_full_name.startswith("Ljava"):
+                        continue
+
+                    method_opcodes, method_strings = self.my_get_method_opcodes(analysis_obj, method, method_name)
+
+                    if len(method_opcodes) == 0 or len(method_opcodes) > 3000:
+                        continue
+
+                    method_num += 1
+                    method_opcode_num = len(method_opcodes)
+                    class_opcode_num += method_opcode_num
+
+                    methodmd5 = hashlib.md5()
+                    methodmd5.update(' '.join(map(str, method_opcodes)).encode("utf-8"))
+                    method_md5_value = methodmd5.hexdigest()
+
+                    class_method_md5_list.append(method_md5_value)
+
+                    method_info_list.append(method_md5_value)
+                    method_info_list.append(method_opcodes)
+                    method_info_list.append(method_strings)
+                    method_info_list.append(method_opcode_num)
+                    method_info_list.append(method_descriptor)
+
+                    # Avoid the effects of method overloading in a class, so for overloaded methods, you must ensure that the method names are different
+                    class_method_info_dict[method_name] = method_info_list
+
+                if (class_access_flags.find("interface") != -1 or class_access_flags.find("abstract") != -1):
+                    class_info_list.append(class_method_sigs)
+                    class_info_list.append(class_desc)
+                    self.classes_dict[cls.get_name().replace("/", ".")[1:-1]] = class_info_list
+                    continue
+
+                if len(class_method_info_dict) == 0:
+                    continue
+
+                class_method_md5_list.sort()
+                class_md5 = ""
+                for method_md5 in class_method_md5_list:
+                    class_md5 += method_md5
+
+                classmd5 = hashlib.md5()
+                classmd5.update(class_md5.encode("utf-8"))
+                class_md5_value = classmd5.hexdigest()
+
+                class_info_list.append(class_md5_value)
+                class_info_list.append(method_num)
+
+                class_info_list.append(class_opcode_num)
+                class_info_list.append(class_method_info_dict)
+                # class_info_list.append(Counter(class_field_sigs))
+                class_info_list.append(class_method_sigs)
+                class_info_list.append(class_field_sigs)
+                class_info_list.append(class_desc)
+
+                self.classes_dict[cls.get_name().replace("/", ".")[1:-1]] = class_info_list
+
+                # if 'retrofit2' in class_name:
+                #     retrofit += class_opcode_num
+                #     print(class_name, class_opcode_num, retrofit)
+            # print(f"retrofit2 {self.apk_name}", retrofit)
+
+        time_end = datetime.datetime.now()
+        self.LOGGER.debug("Parsing apk completed, time: %d ms", toMillisecond(time_start, time_end))
+
+    def my_get_method_opcodes(self, analysis_obj: Analysis, method: EncodedMethod, method_name: str):
+        strings = []
+        instructions = []
+        # cur_instructions = []
+        num = 1
+
+        queue = []
+
+        visited = set()
+        try:
+            mx: MethodAnalysis = analysis_obj.get_method(method)
+            if len(mx.basic_blocks.bb) > 0:
+                first_block: DVMBasicBlock = mx.basic_blocks.get_basic_block_pos(0)
+                queue.append(first_block)  
+                if len(mx.exceptions.gets()) > 0:
+                    for exception in mx.exceptions.gets():
+                        for exc in exception.exceptions:
+                            queue.append(exc[2])
+            else:
+                return instructions, strings
+        except Exception as e:
+            print("method: ", method)
+            print(e)
+            return instructions, strings
+
+        while queue:
+            block = queue.pop(0) 
+            if block in visited:
+                continue
+            visited.add(block)
+
+            for ins in block.get_instructions():
+                name = ins.get_name()
+                instructions.append(ins.get_op_value())
+                # cur_instructions.append(ins.get_op_value())
+                # if name.startswith("invoke"):
+                    # line = ins.get_output()
+                    # invoke_info = line[line.find("L"):]
+                    # method_info = invoke_info.replace("->", " ").replace("(", " (")
+                    #
+                    # if method_info.startswith("Ljava"):
+                    #     continue
+
+                    # node_info = [cur_instructions[:-1]]
+                    # invoke_method_valid_name = valid_method_name(method_info)  
+                    # node_info.append(invoke_method_valid_name)
+                    # self.nodes_dict[method_name + "_" + str(num)] = node_info
+                    # num += 1
+                    # cur_instructions = []
+                if name == "const-string":
+                    raw_string = ins.get_raw_string()
+                    if raw_string != "":
+                        strings.append(raw_string)
+                elif name.startswith("invoke"):
+                    api_token = _extract_invoke_api_token(ins.get_output())
+                    if api_token:
+                        self.external_api_tokens.add(api_token)
+
+            # Determine the block to traverse based on the conditional branch
+            last_ins = list(block.get_instructions())[-1]
+            if last_ins.get_name() in self.condition_jump_ins: 
+                blocks = block.get_next()
+                false_target = block.get_end()
+                true_branch = None
+                false_branch = None
+                if false_target == blocks[0][2].get_start():
+                    true_branch = blocks[1][2]
+                    false_branch = blocks[0][2]
+                elif false_target == blocks[1][2].get_start():
+                    true_branch = blocks[0][2]
+                    false_branch = blocks[1][2]
+                else:
+                    Exception("Invalid jump target offset")
+
+                if last_ins.get_name() in self.half_condition_jump_ins:
+                    queue.append(true_branch)
+                    queue.append(false_branch)
+                else:
+                    queue.append(false_branch)
+                    queue.append(true_branch)
+
+            else:
+                for child in block.get_next():
+                    queue.append(child[2])
+
+        # node_info = [cur_instructions[:-1], []]
+        # self.nodes_dict[method_name + "_" + str(num)] = node_info
+        return instructions, strings
+
+    # Add the specified element to the class filter
+    def _add_class_filter(self, class_filter, index):
+        index_num = class_filter.get(index, 0)
+        count = int(index_num) + 1
+        if count > filter_record_limit:
+            count = filter_record_limit
+        class_filter[index] = count
+
+    # Add the class name from the app to the collection in the appropriate place in the Bloom filter.
+    def _add_filter(self, class_name, index, num):
+        contain_list = self.app_filter.get(index, [set() for i in range(filter_record_limit)])
+        set_index = int(num) - 1
+        if set_index > filter_record_limit:
+            set_index = filter_record_limit
+        class_set = contain_list.pop(set_index)
+        class_set.add(class_name)
+        contain_list.insert(set_index, class_set)
+        self.app_filter[index] = contain_list
